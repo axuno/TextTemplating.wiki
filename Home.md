@@ -32,7 +32,7 @@ public class HelloModel
 
 2. Define the template
 ```
-Hello {%{{{model.name}}}%} :)
+Hello {{model.name}}} :)
 ```
 
 Note, that by default, the engine will use "snake_case". See below for more details.
@@ -79,7 +79,7 @@ public class DemoTemplateDefinitionProvider : TemplateDefinitionProvider
 The file for the example is `Hello.tpl` and it has the following content:
 
 ```
-Hello {%{{{model.name}}}%} :)
+Hello {{model.name}} :)
 ```
 
 The [Axuno.VirtualFileSystem](https://github.com/axuno/Axuno.VirtualFileSystem) requires to add your files in the `ConfigureServices` part of your app:
@@ -176,7 +176,7 @@ Assuming you need to send an email to a user to reset her/his password.
 Let's assume the following content:
 
 ````
-<a title="{%{{{L "ResetMyPasswordTitle"}}}%}" href="{%{{{model.link}}}%}">{%{{{L "ResetMyPassword" model.name}}}%}</a>
+<a title="{{L "ResetMyPasswordTitle"}}" href="{{model.link}}">{{L "ResetMyPassword" model.name}}</a>
 ````
 
 `L` stands for the function that is used to localize the given word based on the current user culture. You need to define the `ResetMyPassword` in a .NET resource file.
