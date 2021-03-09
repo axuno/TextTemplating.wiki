@@ -32,7 +32,7 @@ public class HelloModel
 
 2. Define the template
 ```
-Hello {{model.name}}} :)
+Hello {{model.name}} :)
 ```
 
 Note, that by default, the engine will use "snake_case". See below for more details.
